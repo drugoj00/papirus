@@ -16,9 +16,9 @@
 
 ## Скачать
 
-**Версия 2.0.** [Papirus-2.0.apk](https://github.com/drugoj00/papirus/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/papirus/releases)
+**Версия 3.0.** [Papirus-3.0.apk](https://github.com/drugoj00/papirus/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/papirus/releases)
 
-SHA-256: `4a5039c7303f1a0fd0218263c91992b0a9eaa5e185602663058dccccfb0fe4ad`
+SHA-256: `d49f11d56a67ae3641a4d1a5e360fceb2164100e4314765780c55eb6243e74d4`
 
 ## Возможности
 
@@ -30,6 +30,7 @@ SHA-256: `4a5039c7303f1a0fd0218263c91992b0a9eaa5e185602663058dccccfb0fe4ad`
 - Темы, шрифты, цвета, плавающее окно; тема настроек отдельно
 - Подсказки без интернета, набор свайпом, буфер обмена, калькулятор, эмодзи
 - Свои гифки без интернета в панели эмодзи
+- Гифки из интернета (KLIPY) с поиском, только G и PG, по умолчанию выключены
 - Подсказки менеджера паролей на клавиатуре (Android 11 и новее)
 - Настройки в файл и обратно
 - Обновление из самой программы
@@ -38,13 +39,17 @@ SHA-256: `4a5039c7303f1a0fd0218263c91992b0a9eaa5e185602663058dccccfb0fe4ad`
 
 ## Скриншоты
 
+<img src="screenshots/g1_phone_keys.png" width="215" alt=""> <img src="screenshots/g2_phone_gifs.png" width="215" alt=""> <img src="screenshots/g3_tv_keys.png" width="430" alt=""> <img src="screenshots/g4_tv_gifs.png" width="430" alt="">
+
 <img src="screenshots/l1_tv_dark.png" width="430" alt=""> <img src="screenshots/l6_ring_digit.png" width="430" alt=""> <img src="screenshots/l2_tv_light.png" width="430" alt=""> <img src="screenshots/l4_tv_classic.png" width="430" alt=""> <img src="screenshots/l5_tv_black.png" width="430" alt=""> <img src="screenshots/l7_settings.png" width="430" alt=""> <img src="screenshots/l8_pc.png" width="430" alt=""> <img src="screenshots/l9_pc_signs.png" width="430" alt="">
 
 <img src="screenshots/p1_dark.png" width="215" alt=""> <img src="screenshots/p2_light.png" width="215" alt=""> <img src="screenshots/p5_suggestions.png" width="215" alt=""> <img src="screenshots/p6_symbols.png" width="215" alt=""> <img src="screenshots/p8_calculator.png" width="215" alt=""> <img src="screenshots/p7_emoji.png" width="215" alt=""> <img src="screenshots/p9_settings.png" width="215" alt=""> <img src="screenshots/p10_split.png" width="215" alt="">
 
 ## Требования
 
-Android 5.0 и новее. Разрешения: вибрация, сеть (только для включения по ADB на самом устройстве и обновления из программы) и установка обновлений. Проверено на Android 8, 9, 10, 12 и 15; на планшетах не проверялось.
+Android 5.0 и новее. Разрешения: вибрация, сеть (включение по ADB на самом устройстве, обновление из программы и гифки из интернета) и установка обновлений. Версия 3.0 проверена на Android 17 и 16 (эмулятор), 15 (телефон Samsung и эмулятор), 9 (ТВ-приставка) и 8 (эмулятор ТВ), эмодзи ещё и на Android 6 (эмулятор); на Android 10 и 12 проверялась 1.0; на планшетах не проверялось.
+
+Гифки из интернета: по умолчанию выключены, только G и PG. Гифка вставляется в программы, которые принимают картинки с клавиатуры (Android 7.1 и новее); из мессенджеров проверен только Telegram. Если включить гифки из интернета, сервис KLIPY получает слова из поиска гифок, IP-адрес и случайный номер установки. Остальной набираемый текст не отправляется. Общий ключ KLIPY один на всех, число запросов по нему ограничено; можно подключить свой ключ через мастер. Папирус не связан с KLIPY.
 
 Словари подсказок: [FrequencyWords](https://github.com/hermitdave/FrequencyWords) (Hermit Dave), CC BY-SA 4.0. AndroidX Autofill (Apache 2.0).
 
