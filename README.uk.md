@@ -16,9 +16,9 @@
 
 ## Завантажити
 
-**Версія 3.0.** [Papirus-3.0.apk](https://github.com/drugoj00/papirus/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/papirus/releases)
+**Версія 4.0.** [Papirus-4.0.apk](https://github.com/drugoj00/papirus/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/papirus/releases)
 
-SHA-256: `d49f11d56a67ae3641a4d1a5e360fceb2164100e4314765780c55eb6243e74d4`
+SHA-256: `bd2329968cc62a4d6836107df012940126f5b0d9868b2083445214d8f62035e1`
 
 ## Можливості
 
@@ -27,7 +27,8 @@ SHA-256: `d49f11d56a67ae3641a4d1a5e360fceb2164100e4314765780c55eb6243e74d4`
 - Повна розкладка для ТБ та розкладка ПК зі сторінкою знаків [ ] | « »
 - Фірмова розкладка для телефона в портреті: літери в 4 ряди та ряд цифр, клавіші ширші
 - Розділена клавіатура та переставляння клавіш мишею, пальцем або пультом
-- Теми, шрифти, кольори, плаваюче вікно; тема налаштувань окремо
+- Теми, шрифти, власні кольори, плаваюче вікно; тема налаштувань окремо
+- Налаштування вигляду окремо для портрета та ландшафту; у кожного рядка та блока власні висота, розмір, кольори та обведення
 - Підказки без інтернету, набір свайпом, буфер обміну, калькулятор, емодзі
 - Власні гіфки без інтернету на панелі емодзі
 - Гіфки з інтернету (KLIPY) з пошуком, лише G і PG, за замовчуванням вимкнені
@@ -39,6 +40,8 @@ SHA-256: `d49f11d56a67ae3641a4d1a5e360fceb2164100e4314765780c55eb6243e74d4`
 
 ## Знімки екрана
 
+<img src="screenshots/h1_tv.png" width="430" alt=""> <img src="screenshots/h2_phone.png" width="215" alt=""> <img src="screenshots/h3_settings.png" width="215" alt=""> <img src="screenshots/h4_colors.png" width="215" alt="">
+
 <img src="screenshots/g1_phone_keys.png" width="215" alt=""> <img src="screenshots/g2_phone_gifs.png" width="215" alt=""> <img src="screenshots/g3_tv_keys.png" width="430" alt=""> <img src="screenshots/g4_tv_gifs.png" width="430" alt="">
 
 <img src="screenshots/l1_tv_dark.png" width="430" alt=""> <img src="screenshots/l6_ring_digit.png" width="430" alt=""> <img src="screenshots/l2_tv_light.png" width="430" alt=""> <img src="screenshots/l4_tv_classic.png" width="430" alt=""> <img src="screenshots/l5_tv_black.png" width="430" alt=""> <img src="screenshots/l7_settings.png" width="430" alt=""> <img src="screenshots/l8_pc.png" width="430" alt=""> <img src="screenshots/l9_pc_signs.png" width="430" alt="">
@@ -47,7 +50,7 @@ SHA-256: `d49f11d56a67ae3641a4d1a5e360fceb2164100e4314765780c55eb6243e74d4`
 
 ## Вимоги
 
-Android 5.0 і новіше. Дозволи: вібрація, мережа (увімкнення через ADB на самому пристрої, оновлення з програми та гіфки з інтернету) і встановлення оновлень. Версію 3.0 перевірено на Android 17 і 16 (емулятор), 15 (телефон Samsung та емулятор), 9 (ТБ-приставка) і 8 (емулятор ТБ), емодзі ще й на Android 6 (емулятор); на Android 10 і 12 перевірялася 1.0; на планшетах не перевірялося.
+Android 5.0 і новіше. Дозволи: вібрація, мережа (увімкнення через ADB на самому пристрої, оновлення з програми та гіфки з інтернету) і встановлення оновлень. Версію 4.0 перевірено на Android 17 (емулятор), 15 (телефон Samsung та емулятор) і 9 (ТБ-приставка); на Android 16, 8 (емулятор ТБ) та емодзі на Android 6 перевірялася 3.0, на Android 10 і 12 перевірялася 1.0; на планшетах не перевірялося.
 
 Гіфки з інтернету: за замовчуванням вимкнені, лише G і PG. Гіфка вставляється в програми, які приймають зображення з клавіатури (Android 7.1 і новіше); з месенджерів перевірено лише Telegram. Якщо увімкнути гіфки з інтернету, сервіс KLIPY отримує слова з пошуку гіфок, IP-адресу та випадковий номер встановлення. Решта набраного тексту не надсилається. Спільний ключ KLIPY один на всіх, кількість запитів за ним обмежена; можна підключити власний ключ через майстер. Папірус не пов'язаний із KLIPY.
 

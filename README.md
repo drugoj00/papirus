@@ -16,9 +16,9 @@ A keyboard for Android TV, TV boxes and phones.
 
 ## Download
 
-**Version 3.0.** [Papirus-3.0.apk](https://github.com/drugoj00/papirus/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/papirus/releases)
+**Version 4.0.** [Papirus-4.0.apk](https://github.com/drugoj00/papirus/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/papirus/releases)
 
-SHA-256: `d49f11d56a67ae3641a4d1a5e360fceb2164100e4314765780c55eb6243e74d4`
+SHA-256: `bd2329968cc62a4d6836107df012940126f5b0d9868b2083445214d8f62035e1`
 
 ## Features
 
@@ -27,7 +27,8 @@ SHA-256: `d49f11d56a67ae3641a4d1a5e360fceb2164100e4314765780c55eb6243e74d4`
 - Full TV layout and a PC layout with a [ ] | « » symbol page
 - Signature phone portrait layout: 4 letter rows and a number row, wider keys (Russian and Ukrainian)
 - Split keyboard and key rearranging by mouse, finger or remote
-- Themes, fonts, colors, floating window; separate settings theme
+- Themes, fonts, your own colors, floating window; separate settings theme
+- Look settings separate for portrait and landscape; every row and block has its own height, size, colors and outline
 - Offline suggestions, swipe typing, clipboard, calculator, emoji
 - Your own offline GIFs in the emoji panel
 - Internet GIFs (KLIPY) with search, G and PG only, off by default
@@ -39,6 +40,8 @@ SHA-256: `d49f11d56a67ae3641a4d1a5e360fceb2164100e4314765780c55eb6243e74d4`
 
 ## Screenshots
 
+<img src="screenshots/h1_tv.png" width="430" alt=""> <img src="screenshots/h2_phone.png" width="215" alt=""> <img src="screenshots/h3_settings.png" width="215" alt=""> <img src="screenshots/h4_colors.png" width="215" alt="">
+
 <img src="screenshots/g1_phone_keys.png" width="215" alt=""> <img src="screenshots/g2_phone_gifs.png" width="215" alt=""> <img src="screenshots/g3_tv_keys.png" width="430" alt=""> <img src="screenshots/g4_tv_gifs.png" width="430" alt="">
 
 <img src="screenshots/l1_tv_dark.png" width="430" alt=""> <img src="screenshots/l6_ring_digit.png" width="430" alt=""> <img src="screenshots/l2_tv_light.png" width="430" alt=""> <img src="screenshots/l4_tv_classic.png" width="430" alt=""> <img src="screenshots/l5_tv_black.png" width="430" alt=""> <img src="screenshots/l7_settings.png" width="430" alt=""> <img src="screenshots/l8_pc.png" width="430" alt=""> <img src="screenshots/l9_pc_signs.png" width="430" alt="">
@@ -47,7 +50,7 @@ SHA-256: `d49f11d56a67ae3641a4d1a5e360fceb2164100e4314765780c55eb6243e74d4`
 
 ## Requirements
 
-Android 5.0 or newer. Permissions: vibration, network (to enable the keyboard via ADB on the device itself, for in-app updates and for internet GIFs) and installing updates. Version 3.0 was tested on Android 17 and 16 (emulator), 15 (Samsung phone and emulator), 9 (TV box) and 8 (TV emulator), emoji also on Android 6 (emulator); Android 10 and 12 were tested with 1.0; not tested on tablets.
+Android 5.0 or newer. Permissions: vibration, network (to enable the keyboard via ADB on the device itself, for in-app updates and for internet GIFs) and installing updates. Version 4.0 was tested on Android 17 (emulator), 15 (Samsung phone and emulator) and 9 (TV box); Android 16, 8 (TV emulator) and emoji on Android 6 were tested with 3.0, Android 10 and 12 with 1.0; not tested on tablets.
 
 Internet GIFs: off by default, G and PG only. A GIF is inserted into apps that accept pictures from a keyboard (Android 7.1 and newer); among messengers only Telegram was checked. If you turn on internet GIFs, the KLIPY service receives your GIF search words, IP address and a random install number. The rest of what you type is not sent. One KLIPY key is shared by everyone and the number of requests is limited; you can connect your own key through the wizard. Papyrus is not affiliated with KLIPY.
 
