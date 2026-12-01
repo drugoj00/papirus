@@ -37,7 +37,7 @@ SHA-256: `9f34d77107e123f978904be9fa0a7bc9d36d07da1d68ad14558d2dfa32a38b5b`
 - Password manager suggestions on the keyboard (Android 11 and newer)
 - Settings to a file and back
 - In-app updates of the program and the languages
-- Extra languages as separate files, 32 of them: found by search, downloaded and installed right from the program ([papirus-languages](https://github.com/drugoj00/papirus-languages))
+- Extra languages as separate files, 34 of them: found by search, downloaded and installed right from the program ([papirus-languages](https://github.com/drugoj00/papirus-languages))
 - Enable via ADB without a computer
 - No ads
 
