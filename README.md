@@ -16,9 +16,9 @@ A keyboard for Android TV, TV boxes and phones.
 
 ## Download
 
-**Version 6.0.** [Papirus-6.0.apk](https://github.com/drugoj00/papirus/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/papirus/releases)
+**Version 7.0.** [Papirus-7.0.apk](https://github.com/drugoj00/papirus/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/papirus/releases)
 
-SHA-256: `9f34d77107e123f978904be9fa0a7bc9d36d07da1d68ad14558d2dfa32a38b5b`
+SHA-256: `3c524cbe6939216bcb2a0364772b5d9aea5209efdc51714fa1c9e94e01887bc0`
 
 ## Features
 
@@ -30,12 +30,12 @@ SHA-256: `9f34d77107e123f978904be9fa0a7bc9d36d07da1d68ad14558d2dfa32a38b5b`
 - Two letters on keys, like on a PC
 - Split keyboard and key rearranging by mouse, finger or remote
 - Themes, fonts, your own colors, floating window; separate settings theme
-- Look settings separate for portrait and landscape; every row and block has its own height, size, colors and outline
+- Portrait and Landscape tabs with their own look settings, in landscape and on TV the sections are on the left; every row and block has its own height, size, colors and outline
 - Offline suggestions, swipe typing, clipboard, calculator, emoji
 - Your own offline GIFs in the emoji panel
 - Internet GIFs (KLIPY) with search, G and PG only, off by default
 - Password manager suggestions on the keyboard (Android 11 and newer)
-- Settings to a file and back
+- Settings to a file and back: copies with date and time, a list of found copies
 - In-app updates of the program and the languages
 - Extra languages as separate files, 34 of them: found by search, downloaded and installed right from the program ([papirus-languages](https://github.com/drugoj00/papirus-languages))
 - Enable via ADB without a computer
@@ -57,7 +57,7 @@ SHA-256: `9f34d77107e123f978904be9fa0a7bc9d36d07da1d68ad14558d2dfa32a38b5b`
 
 ## Requirements
 
-Android 5.0 or newer. Permissions: vibration, network (to enable the keyboard via ADB on the device itself, for updates of the program and the languages and for internet GIFs) and installing updates. The remote mouse needs Android 7 or newer and a separate Accessibility service, off by default: it receives button presses and can tap the screen; it has no right to read what is on the screen. Version 6.0 was tested on Android 17 (phone emulator), 16 (TV emulator) and the language download window on Android 8 (TV emulator); on Android 15 (Samsung phone) and 9 (TV box) 5.0 was tested; emoji on Android 6 were tested with 3.0, Android 10 and 12 with 1.0; not tested on tablets.
+Android 5.0 or newer. Permissions: vibration, network (to enable the keyboard via ADB on the device itself, for updates of the program and the languages and for internet GIFs) and installing updates; on Android 9 and older also access to storage, asked only when saving or restoring a copy of the settings. The remote mouse needs Android 7 or newer and a separate Accessibility service, off by default: it receives button presses and can tap the screen; it has no right to read what is on the screen. Version 7.0 was tested on Android 17 (phone emulator), 16 (TV emulator) and 9 (TV box); on Android 15 (Samsung phone) 5.0 was tested; emoji on Android 6 were tested with 3.0, Android 10 and 12 with 1.0; not tested on tablets.
 
 Internet GIFs: off by default, G and PG only. A GIF is inserted into apps that accept pictures from a keyboard (Android 7.1 and newer); among messengers only Telegram was checked. If you turn on internet GIFs, the KLIPY service receives your GIF search words, IP address and a random install number. The rest of what you type is not sent. One KLIPY key is shared by everyone and the number of requests is limited; you can connect your own key through the wizard. Papyrus is not affiliated with KLIPY.
 
