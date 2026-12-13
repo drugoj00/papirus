@@ -18,7 +18,7 @@
 
 **Версия 16.0.** [Papirus-16.0.apk](https://github.com/drugoj00/papirus/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/papirus/releases)
 
-SHA-256: `6bebf074f0265af73308b9d8b8d71f4f9eabb9a04963fb26bb9bc2650fa3be2f`
+SHA-256: `c8e1f1791b20da57eb29c5a073794c7840408ae9fac95e886d9743aba43394fa`
 
 ## Возможности
 
