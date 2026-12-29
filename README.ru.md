@@ -16,9 +16,9 @@
 
 ## Скачать
 
-**Версия 19.0.** [Papirus-19.0.apk](https://github.com/drugoj00/papirus/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/papirus/releases)
+**Версия 20.0.** [Papirus-20.0.apk](https://github.com/drugoj00/papirus/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/papirus/releases)
 
-SHA-256: `7244f8b3a526fdc28ca2fdbed150889eaa138abc1c71f38da03ffcd46121851d`
+SHA-256: `63874af56497f4466ffa159a964eddba5b15daa88b9b7627802ce856d54ec925`
 
 ## Возможности
 
