@@ -18,7 +18,7 @@ A keyboard for Android TV, TV boxes and phones.
 
 **Version 20.0.** [Papirus-20.0.apk](https://github.com/drugoj00/papirus/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/papirus/releases)
 
-SHA-256: `63874af56497f4466ffa159a964eddba5b15daa88b9b7627802ce856d54ec925`
+SHA-256: `9e99ad6b537ec1fc3b10f128041417044ecd93682d0543c180a0e37c4302fd88`
 
 ## Features
 
