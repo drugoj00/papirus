@@ -16,9 +16,9 @@
 
 ## Завантажити
 
-**Версія 20.0.** [Papirus-20.0.apk](https://github.com/drugoj00/papirus/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/papirus/releases)
+**Версія 21.0.** [Papirus-21.0.apk](https://github.com/drugoj00/papirus/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/papirus/releases)
 
-SHA-256: `9e99ad6b537ec1fc3b10f128041417044ecd93682d0543c180a0e37c4302fd88`
+SHA-256: `3fea5976b8f28a83307ad9bdbc5a2359daa6b3fdf2c840bbccee42a4e0583211`
 
 ## Можливості
 
